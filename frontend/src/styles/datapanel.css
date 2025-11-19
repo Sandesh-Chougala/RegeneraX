@@ -1,0 +1,209 @@
+/* Data Panel Styles */
+.data-panel {
+  background-color: rgba(30, 41, 59, 0.95);
+  backdrop-filter: blur(8px);
+  border-radius: 0.75rem;
+  border: 1px solid #334155;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+}
+
+.data-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.data-panel-header:hover {
+  background-color: rgba(51, 65, 85, 0.5);
+}
+
+.data-panel-header-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.data-panel-icon-container {
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  background: linear-gradient(to bottom right, rgba(6, 182, 212, 0.2), rgba(20, 184, 166, 0.2));
+}
+
+.data-panel-icon-container svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: #22d3ee;
+}
+
+.data-panel-title {
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+}
+
+.data-panel-subtitle {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  margin: 0;
+}
+
+.data-panel-header-right {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.data-panel-collapse-button {
+  padding: 0.375rem;
+  border-radius: 0.5rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.data-panel-collapse-button:hover {
+  background-color: #475569;
+}
+
+.data-panel-collapse-button svg {
+  width: 1rem;
+  height: 1rem;
+  color: #94a3b8;
+}
+
+.data-panel-content {
+  padding: 1rem;
+  border-top: 1px solid #334155;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Panel Content Styles */
+.panel-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.panel-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.panel-card {
+  background-color: rgba(51, 65, 85, 0.5);
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+}
+
+.panel-card-label {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  margin-bottom: 0.25rem;
+}
+
+.panel-card-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.panel-card-change {
+  font-size: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+.panel-card-change-positive {
+  color: #4ade80;
+}
+
+.panel-card-change-negative {
+  color: #f87171;
+}
+
+.panel-progress-container {
+  background-color: rgba(51, 65, 85, 0.5);
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+}
+
+.panel-progress-label {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  margin-bottom: 0.5rem;
+}
+
+.panel-progress-bar-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.panel-progress-bar {
+  flex: 1;
+  height: 0.5rem;
+  background-color: #475569;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.panel-progress-bar-fill {
+  height: 100%;
+  border-radius: 9999px;
+}
+
+.panel-progress-bar-fill-green {
+  background: linear-gradient(to right, #4ade80, #facc15);
+  width: 75%;
+}
+
+.panel-progress-bar-fill-cyan {
+  background: linear-gradient(to right, #22d3ee, #14b8a6);
+  width: 80%;
+}
+
+.panel-progress-text {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.panel-progress-text-green {
+  color: #4ade80;
+}
+
+.panel-progress-text-cyan {
+  color: #22d3ee;
+}
+
+.panel-trend-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.panel-trend-icon {
+  width: 1rem;
+  height: 1rem;
+  color: #22d3ee;
+}
+
+.panel-trend-text {
+  font-size: 0.875rem;
+  color: #ffffff;
+}
+
